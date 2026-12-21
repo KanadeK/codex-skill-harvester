@@ -107,4 +107,4 @@ Skill-format claims rely only on OpenAI's official [Skills documentation](https:
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)

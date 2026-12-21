@@ -107,4 +107,4 @@ Skill 格式只依赖 OpenAI 官方 [Skills 文档](https://developers.openai.co
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
