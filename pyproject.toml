@@ -7,7 +7,7 @@ name = "codex-skill-harvester"
 version = "0.2.0"
 description = "会过日子 · Human Skills — Evidence-reviewed bilingual Codex Skills for everyday life and software"
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = { file = "LICENSE" }
 authors = [{ name = "KanadeK" }]
 dependencies = []
 
